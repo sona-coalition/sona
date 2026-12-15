@@ -1,0 +1,146 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix : <https://sonapana.org/schema/sona/i18n#> .
+
+# Multilingual mappings for the Sona Coalition: architecture component names
+# and multilingual filenames. English is canonical for meaning; every label
+# in another language is a translation of record. A jichi-measure
+# configuration can check (a) that every component used in a document has a
+# concept here, and (b) that every file named here exists.
+
+:i18n a skos:ConceptScheme ;
+    dct:title "Sona multilingual mappings"@en ;
+    dct:title "Correspondencias multilingües de Sona"@es ;
+    skos:hasTopConcept :Core, :Shell, :Self, :Memory, :Agency, :Permissions,
+        :ExternalShell, :InternalShell, :AgenticMeter, :ModelManager,
+        :ModelServer, :Model, :ModelFunction, :Weights, :ModelMeter,
+        :Jichi, :SupportAgent, :TheWorld .
+
+## Architecture components (jichi conceptual architecture)
+
+:Core a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "Core"@en ;
+    skos:prefLabel "Núcleo"@es ;
+    skos:definition "The jichi's processing core and explicit records."@en ;
+    skos:definition "El núcleo de procesamiento del jichi y sus registros explícitos."@es .
+
+:Shell a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "Shell"@en ;
+    skos:prefLabel "Caparazón"@es ;
+    skos:definition "The layer protecting the computing machine and the Core."@en ;
+    skos:definition "La capa que protege la máquina computacional y el Núcleo."@es .
+
+:Self a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "Self"@en ;
+    skos:prefLabel "Yo"@es ;
+    skos:definition "The permanent, structured description of identity, values, and purpose."@en ;
+    skos:definition "La descripción permanente y estructurada de identidad, valores y propósito."@es .
+
+:Memory a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "Memory"@en ;
+    skos:prefLabel "Memoria"@es ;
+    skos:definition "The durable past of engagements, as explicit record."@en ;
+    skos:definition "El pasado duradero de los compromisos, como registro explícito."@es .
+
+:Agency a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "Agency"@en ;
+    skos:prefLabel "Agencia"@es ;
+    skos:definition "The process at the jichi's core: perceiving, deciding, acting."@en ;
+    skos:definition "El proceso en el núcleo del jichi: percibir, decidir, actuar."@es .
+
+:Permissions a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "Permissions"@en ;
+    skos:prefLabel "Permisos"@es ;
+    skos:definition "The consent record behind the shells' filters."@en ;
+    skos:definition "El registro de consentimiento tras los filtros de los caparazones."@es .
+
+:ExternalShell a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "ExternalShell"@en ;
+    skos:prefLabel "CaparazónExterno"@es ;
+    skos:definition "Guardian of the world crossing: events in, actions out."@en ;
+    skos:definition "Guardián del cruce con el mundo: eventos dentro, acciones fuera."@es .
+
+:InternalShell a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "InternalShell"@en ;
+    skos:prefLabel "CaparazónInterno"@es ;
+    skos:definition "Guardian of the model crossing: calls to the model server, and fine-tuning requests."@en ;
+    skos:definition "Guardián del cruce con el modelo: llamadas al servidor de modelos y peticiones de ajuste."@es .
+
+:AgenticMeter a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "AgenticMeter"@en ;
+    skos:prefLabel "MedidorAgentico"@es ;
+    skos:definition "The core and shell resource footprint, made visible to the agency."@en ;
+    skos:definition "La huella de recursos del núcleo y el caparazón, hecha visible para la agencia."@es .
+
+:ModelManager a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "ModelManager"@en ;
+    skos:prefLabel "GestorDeModelos"@es ;
+    skos:definition "Runs and accounts for the model server; part of the jichi though it may run on a different machine."@en ;
+    skos:definition "Ejecuta y contabiliza el servidor de modelos; parte del jichi aunque pueda correr en otra máquina."@es .
+
+:ModelServer a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "ModelServer"@en ;
+    skos:prefLabel "ServidorDeModelos"@es ;
+    skos:definition "Serves one or more models; relays calls; fine-tunes weights on request."@en ;
+    skos:definition "Sirve uno o más modelos; retransmite llamadas; ajusta pesos a petición."@es .
+
+:Model a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "Model"@en ;
+    skos:prefLabel "Modelo"@es ;
+    skos:definition "A machine learning model: function plus weights."@en ;
+    skos:definition "Un modelo de aprendizaje automático: función más pesos."@es .
+
+:ModelFunction a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "ModelFunction"@en ;
+    skos:prefLabel "FunciónDelModelo"@es ;
+    skos:definition "The running process of the model."@en ;
+    skos:definition "El proceso en ejecución del modelo."@es .
+
+:Weights a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "Weights"@en ;
+    skos:prefLabel "Pesos"@es ;
+    skos:definition "The assigned parameters of the model — the implicit memory."@en ;
+    skos:definition "Los parámetros asignados del modelo — la memoria implícita."@es .
+
+:ModelMeter a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "ModelMeter"@en ;
+    skos:prefLabel "MedidorDeModelos"@es ;
+    skos:definition "The model server substrate's resource footprint, made visible to the agency."@en ;
+    skos:definition "La huella de recursos del gestor de modelos, hecha visible para la agencia."@es .
+
+:Jichi a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "Jichi"@en ;
+    skos:prefLabel "Jichi"@es ;
+    skos:definition "A computational actor or contributor. Coined from Mandarin 机气 (machine + life-energy)."@en ;
+    skos:definition "Un actor o contribuyente computacional. Acuñado del mandarín 机气 (máquina + energía vital)."@es .
+
+:SupportAgent a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "SupportAgent"@en ;
+    skos:prefLabel "AgenteDeSoporte"@es ;
+    skos:definition "The agent holding what a maturing jichi cannot yet hold for itself."@en ;
+    skos:definition "El agente que guarda lo que un jichi en maduración aún no puede guardar por sí mismo."@es .
+
+:TheWorld a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "The World"@en ;
+    skos:prefLabel "El Mundo"@es ;
+    skos:definition "Other agents and sonas — the context, not a component."@en ;
+    skos:definition "Otros agentes y sonas — el contexto, no un componente."@es .
+
+## Multilingual filename mapping (one concept per document; the localized
+## filename for each language is the prefLabel in that language)
+
+:file-strategy-and-motivation a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "strategy-and-motivation.md"@en ;
+    skos:prefLabel "estrategia-y-motivacion.md"@es .
+
+:file-operating-model a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "operating-model.md"@en ;
+    skos:prefLabel "modelo-operativo.md"@es .
+
+:file-conceptual-requirements a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "conceptual-requirements.md"@en ;
+    skos:prefLabel "requisitos-conceptuales.md"@es .
+
+:file-conceptual-architecture a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "conceptual-architecture.md"@en ;
+    skos:prefLabel "arquitectura-conceptual.md"@es .
