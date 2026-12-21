@@ -144,3 +144,23 @@
 :file-conceptual-architecture a skos:Concept ; skos:inScheme :i18n ;
     skos:prefLabel "conceptual-architecture.md"@en ;
     skos:prefLabel "arquitectura-conceptual.md"@es .
+
+:file-jichi-architecture-readme a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "jichi-architecture/README.md"@en ;
+    skos:prefLabel "jichi-architecture/es-LEEME.md"@es .
+
+:file-conceptual-requirements a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "jichi-architecture/conceptual-requirements.md"@en ;
+    skos:prefLabel "jichi-architecture/es-requisitos-conceptuales.md"@es .
+
+:file-conceptual-architecture a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "jichi-architecture/conceptual-architecture.md"@en ;
+    skos:prefLabel "jichi-architecture/es-arquitectura-conceptual.md"@es .
+
+:file-superconductor-architecture a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "jichi-architecture/superconductor-architecture-1.md"@en ;
+    skos:prefLabel "jichi-architecture/es-arquitectura-de-superconductor-1.md"@es .
+
+:file-podman-container-architecture a skos:Concept ; skos:inScheme :i18n ;
+    skos:prefLabel "jichi-architecture/podman-container-architecture-1.md"@en ;
+    skos:prefLabel "jichi-architecture/es-arquitectura-de-contenedor-podman-1.md"@es .
